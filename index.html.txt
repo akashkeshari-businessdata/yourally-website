@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YourAlly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <h1 class="logo">Your<span>Ally</span></h1>
+
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">Founded in 2024</div>
+
+        <h1 class="hero-title">
+          Modern Websites
+          <span>That Grow Businesses</span>
+        </h1>
+
+        <p class="hero-text">
+          YourAlly helps US small businesses create modern, responsive,
+          and high-converting websites that attract customers and help businesses grow online.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="primary-btn">Book Free Consultation</button>
+          <button class="secondary-btn">View Templates</button>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="browser">
+          <div class="browser-top">
+            <div class="dot red"></div>
+            <div class="dot yellow"></div>
+            <div class="dot green"></div>
+          </div>
+
+          <div class="browser-content">
+            <div class="line big"></div>
+            <div class="line"></div>
+            <div class="line short"></div>
+
+            <div class="box-grid">
+              <div class="box"></div>
+              <div class="box cyan"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section">
+    <div class="container about-grid">
+      <div>
+        <p class="section-tag">ABOUT US</p>
+
+        <h2 class="section-title">
+          Built By GenZ Developers Who Understand Modern Users
+        </h2>
+      </div>
+
+      <div>
+        <p class="about-text">
+          Founded in 2024 by Akash Keshari, YourAlly focuses on helping
+          small businesses establish a strong online presence through modern websites, SEO, and ongoing support.
+        </p>
+
+        <p class="about-subtext">
+          We understand what customers expect from modern businesses online.
+          Our goal is not just to create websites — but to help businesses grow through better digital experiences.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section dark-section">
+    <div class="container">
+      <div class="center">
+        <p class="section-tag">SERVICES</p>
+
+        <h2 class="section-title">
+          Everything Your Business Needs Online
+        </h2>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="number">01</div>
+          <h3>Modern Website Development</h3>
+          <p>Custom modern websites built according to your business requirements.</p>
+        </div>
+
+        <div class="card">
+          <div class="number">02</div>
+          <h3>Website Redesign</h3>
+          <p>Transform outdated websites into modern responsive experiences.</p>
+        </div>
+
+        <div class="card">
+          <div class="number">03</div>
+          <h3>Website Management</h3>
+          <p>Continuous updates and maintenance for your business website.</p>
+        </div>
+
+        <div class="card">
+          <div class="number">04</div>
+          <h3>SEO Services</h3>
+          <p>Improve Google visibility and attract more customers online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="section">
+    <div class="container">
+      <div class="center">
+        <p class="section-tag">PROCESS</p>
+
+        <h2 class="section-title">
+          How We Work
+        </h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="step">1</div>
+          <p>Choose a website template</p>
+        </div>
+
+        <div class="process-card">
+          <div class="step">2</div>
+          <p>Pay 1/3rd of the project fee</p>
+        </div>
+
+        <div class="process-card">
+          <div class="step">3</div>
+          <p>Requirement understanding meeting</p>
+        </div>
+
+        <div class="process-card">
+          <div class="step">4</div>
+          <p>50% project review meeting</p>
+        </div>
+
+        <div class="process-card">
+          <div class="step">5</div>
+          <p>Final delivery after complete payment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section dark-section">
+    <div class="container">
+      <div class="center">
+        <p class="section-tag">PRICING</p>
+
+        <h2 class="section-title">
+          Affordable Plans For Small Businesses
+        </h2>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Starter Website</h3>
+          <div class="price">$300</div>
+          <ul>
+            <li>Responsive Design</li>
+            <li>Modern Layout</li>
+            <li>Mobile Optimized</li>
+            <li>Basic SEO</li>
+          </ul>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="popular">Most Popular</div>
+
+          <h3>Growth Website</h3>
+          <div class="price">$420</div>
+
+          <ul>
+            <li>Advanced Design</li>
+            <li>Animations</li>
+            <li>Business Sections</li>
+            <li>Improved SEO</li>
+          </ul>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Premium Website</h3>
+          <div class="price">$600</div>
+          <ul>
+            <li>Premium UI/UX</li>
+            <li>Full Branding</li>
+            <li>Advanced Features</li>
+            <li>Priority Support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>
+          Your Business Deserves More Than A Basic Website
+        </h2>
+
+        <p>
+          Let YourAlly help your business create a modern online presence that attracts customers and builds trust.
+        </p>
+
+        <button class="primary-btn">
+          Schedule A Meeting
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container footer-content">
+      <div>
+        <h3 class="logo">Your<span>Ally</span></h3>
+
+        <p class="footer-text">
+          Founded in 2024 • Co-Founder: Akash Keshari
+        </p>
+      </div>
+
+      <div>
+        <p>Ready to grow your business online?</p>
+        <p class="email">yourallybusiness@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
